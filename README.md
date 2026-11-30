@@ -30,15 +30,27 @@ A robust, modular condition monitoring pipeline built in Python for real-time vi
 ```
 
 ## ⚙️ Configuration & Parameters
-**Window Size (WINDOW_SIZE): 4096 samples**
-**Step Size (STEP_SIZE): 2048 samples**
-**Sampling Frequency (FS): 200000/3 ≈ 66666.67Hz**
-**MQTT Topic: factory/phm2009/vibration (QoS 1)**
-**Baseline Reference: Run_80.csv**
+- **Window Size (WINDOW_SIZE): 4096 samples**
+- **Step Size (STEP_SIZE): 2048 samples**
+- **Sampling Frequency (FS): 200000/3 ≈ 66666.67Hz**
+- **MQTT Topic: factory/phm2009/vibration (QoS 1)**
+- **Baseline Reference: Run_80.csv**
 
 ## 🛠️ Tech Stack
-**Language: Python**
-**Libraries: NumPy, SciPy, Paho-MQTT, Pandas**
-**Protocol: MQTT (Lightweight IoT messaging)**
-**Dataset: PHM 2009 Gearbox Fault Dataset**
+- **Language: Python**
+- **Libraries: NumPy, SciPy, Paho-MQTT, Pandas**
+- **Protocol: MQTT (Lightweight IoT messaging)**
+- **Dataset: PHM 2009 Gearbox Fault Dataset**
+
+## 📌 Usage
+- **1. Ensure an MQTT broker (e.g., Mosquitto) is running.**
+- **2. Configure the dataset paths and broker addresses in sender.py and receiver.py.**
+- **3. Start the receiver to listen for incoming telemetry:**
+```text
+ python receiver.py
+```
+- **4. Start the receiver to listen for incoming telemetry:**
+```text
+python sender.py
+```
 
