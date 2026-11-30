@@ -26,7 +26,7 @@ A robust, modular condition monitoring pipeline built in Python for real-time vi
 ├── VA.py               # Core DSP algorithmic library & fault detection logic
 ├── sender.py           # MQTT telemetry publisher (reads CSVs, extracts windows, streams JSON)
 ├── receiver.py         # MQTT telemetry subscriber, multi-channel analyzer & final evaluator
-└── fault_frequencies.py # Bearing and gear characteristic frequency calculator
+
 ```
 
 ## ⚙️ Configuration & Parameters
